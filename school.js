@@ -204,3 +204,5 @@ window.SCHOOL.shuttle = { name: ["교내 순환 셔틀", "Campus loop shuttle"],
     ["eng2", "제2공학관", "Engineering Building 2", "제2공학관", null, 3.5],
     ["dorm", "기숙사", "Dormitories", null, [-250, -330], 3.5]
   ] };
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["언양식 불고기", "Eonyang-style bulgogi", "🍖", 1.15, 150], ["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190]];
