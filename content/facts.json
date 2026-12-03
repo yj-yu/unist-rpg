@@ -2,12 +2,28 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "울산과학기술원은 울산 울주군 언양읍에 있다.",
-   "en": "Ulsan National Institute of Science and Technology is in Eonyang-eup, Ulju County, Ulsan."
+   "t": "울산과학기술원은 울산 울주군 언양읍, 유니스트길 50에 있다.",
+   "en": "UNIST is at 50 UNIST-gil, Eonyang-eup, Ulju County, Ulsan."
   },
   {
-   "t": "2009년 문을 열었고 2015년 과학기술원이 됐다.",
-   "en": "It opened in 2009 and became a science and technology institute in 2015."
+   "t": "2009년 3월 첫 신입생을 받았고, 2015년 과학기술원으로 바뀌었다.",
+   "en": "It took its first freshmen in March 2009 and became a science and technology institute in 2015."
+  },
+  {
+   "t": "처음에는 우리나라 첫 법인화 국립대학(울산과학기술대학교)으로 출발했다.",
+   "en": "It started as Korea's first incorporated national university (Ulsan National Institute of Science and Technology, then a university)."
+  },
+  {
+   "t": "강의 대부분을 영어로 한다.",
+   "en": "Most courses are taught in English."
+  },
+  {
+   "t": "캠퍼스 안에 이차전지 산학연 연구센터가 있다. 배터리는 이 학교의 대표 연구 분야 가운데 하나다.",
+   "en": "There is a battery R&D center on campus. Batteries are one of the school's flagship research areas."
+  },
+  {
+   "t": "공학관들 사이에 가막못이 있고, 캠퍼스 남쪽 너머에는 사연댐 호수(사연호)가 펼쳐진다.",
+   "en": "Gamak Pond sits between the engineering buildings, and beyond the south of campus lies the Sayeon Dam reservoir."
   }
  ],
  "kind": {
