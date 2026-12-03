@@ -159,70 +159,6 @@ window.SCHOOL = {
   }
  ],
  "testBuilding": "대학본부",
- "shuttle": [
-  [
-   "gate",
-   "정문 분수대",
-   "Main Gate Fountain",
-   null,
-   [
-    127,
-    -38
-   ],
-   3.5
-  ],
-  [
-   "hq",
-   "대학본부",
-   "Main Administration Building",
-   "대학본부",
-   null,
-   3.5
-  ],
-  [
-   "union",
-   "학생회관",
-   "Student Union",
-   "학생회관",
-   null,
-   3.5
-  ],
-  [
-   "lib",
-   "학술정보관",
-   "Library",
-   "학술정보관",
-   null,
-   3.5
-  ],
-  [
-   "eng4",
-   "제4공학관",
-   "Engineering Building 4",
-   "제4공학관",
-   null,
-   3.5
-  ],
-  [
-   "eng2",
-   "제2공학관",
-   "Engineering Building 2",
-   "제2공학관",
-   null,
-   3.5
-  ],
-  [
-   "dorm",
-   "기숙사",
-   "Dormitories",
-   null,
-   [
-    -250,
-    -330
-   ],
-   3.5
-  ]
- ]
 };
 document.documentElement.style.setProperty("--c1", "#0a4ea2");
 document.documentElement.style.setProperty("--c2", "#00b5e2");
@@ -257,3 +193,14 @@ window.SCHOOL.landmarks = [
  {"id": "fountain2", "kind": "fountain", "at": [-117.2, -103.3], "name": ["광장 분수대", "Plaza Fountain"], "about": ["학생들이 모이는 광장의 분수대.", "The fountain in the plaza where students gather."], "r": 5},
  {"id": "mascot", "kind": "animal", "at": [80, 0]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): 정류장 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리]. 실제 셔틀은 캠퍼스 밖 노선이라 교내 순환 정류장은 게임용으로 고른 자리 */
+window.SCHOOL.shuttle = { name: ["교내 순환 셔틀", "Campus loop shuttle"], loop: "east", stops: [
+    ["gate", "정문 분수대", "Main Gate Fountain", null, [127, -38], 3.5],
+    ["hq", "대학본부", "Main Administration Building", "대학본부", null, 3.5],
+    ["union", "학생회관", "Student Union", "학생회관", null, 3.5],
+    ["lib", "학술정보관", "Library", "학술정보관", null, 3.5],
+    ["eng4", "제4공학관", "Engineering Building 4", "제4공학관", null, 3.5],
+    ["eng2", "제2공학관", "Engineering Building 2", "제2공학관", null, 3.5],
+    ["dorm", "기숙사", "Dormitories", null, [-250, -330], 3.5]
+  ] };
