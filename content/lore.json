@@ -1,0 +1,28 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "윤이 굿즈는 보이면 일단 사요. 아기 윤이 프로필은 아직도 못 바꿨어요.", "en": "If I see Yoon-i merch, I buy it. I still haven't changed my baby Yoon-i profile picture."},
+  {"t": "가막못 둘레를 한 바퀴 돌면 머리가 좀 정리돼요.", "en": "One lap around Gamak Pond and my head clears up."},
+  {"t": "봄에 벚꽃 피면 캠퍼스 전체가 분홍색이 돼요. 그 주엔 다들 사진 찍느라 바빠요.", "en": "When the cherry blossoms open, the whole campus turns pink. Everyone's busy taking photos that week."},
+  {"t": "수업이 거의 영어라서, 꿈도 가끔 영어로 꿔요. 문법은 엉망이지만요.", "en": "Classes are mostly in English, so sometimes I dream in English. Terrible grammar, though."},
+  {"t": "강의는 미리 보고 와야 해요. 안 보고 오면 토론 시간에 조용해져요.", "en": "You have to watch the lectures beforehand. Skip it and you go very quiet in discussion."},
+  {"t": "1학년 끝날 때 전공 고르는데, 저는 마지막 날까지 고민했어요.", "en": "We pick majors at the end of first year. I agonized until the very last day."},
+  {"t": "거의 다 기숙사에 사니까 밤 열두 시에도 캠퍼스가 살아 있어요.", "en": "Almost everyone lives in the dorms, so the campus is still alive at midnight."},
+  {"t": "언양 시내 나가는 날은 버스 시간표부터 봐요. 놓치면 한참 기다려요.", "en": "Before heading into Eonyang I check the bus times. Miss one and it's a long wait."},
+  {"t": "언양 하면 불고기라던데, 저는 아직 제대로 못 먹어 봤어요.", "en": "They say Eonyang is famous for bulgogi. I still haven't had a proper plate."},
+  {"t": "숲으로 둘러싸여 있어서 가끔 산속 연구소에 사는 것 같아요.", "en": "Surrounded by forest, it sometimes feels like living in a mountain lab."},
+  {"t": "남쪽으로 사연호가 보이는 길이 있어요. 해 질 무렵에 가 보세요.", "en": "There's a path with a view of Sayeon Lake to the south. Go around sunset."},
+  {"t": "네이비랑 에메랄드 학교 색, 처음엔 어색했는데 지금은 정이 들었어요.", "en": "The navy and emerald school colors felt odd at first. Now I'm attached."},
+  {"t": "울산 바다까지 생각보다 멀어서, 바다 보러 가는 날은 하루를 통째로 써요.", "en": "The Ulsan coast is farther than you'd think, so a beach trip takes the whole day."},
+  {"t": "First in Change라는 슬로건, 시험 전날 밤에 되새기면 좀 힘이 나요.", "en": "Repeating 'First in Change' the night before an exam gives me a little boost."}
+ ],
+ "near": [
+  {"rx": "학술정보관", "t": "학술정보관 자리는 시험 기간에 일찍 가야 있어요. 저는 오늘 늦었어요.", "en": "You need to get to the library early during exams for a seat. I was late today."},
+  {"rx": "학생회관", "t": "학생회관 앞은 동아리 홍보 기간이면 걸어가기가 힘들 정도예요.", "en": "During club recruiting, you can barely walk past the Student Union."},
+  {"rx": "생활관", "t": "생활관 창밖이 숲이라 아침에 새소리로 깨요. 알람보다 먼저요.", "en": "My dorm window faces the forest, so birds wake me up before the alarm does."},
+  {"rx": "노천극장", "t": "노천극장에서 공연 있는 날은 계단에 앉을 자리도 빨리 차요.", "en": "When there's a show at the outdoor theater, even the steps fill up fast."},
+  {"rx": "이차전지", "t": "저 센터가 배터리 연구하는 곳이래요. 제 폰 배터리도 좀 봐 주면 좋겠어요.", "en": "That center does battery research. I wish they'd take a look at my phone battery."},
+  {"rx": "실내체육관", "t": "실내체육관은 비 오는 날 제일 붐벼요. 다들 갈 데가 없거든요.", "en": "The indoor gym is busiest on rainy days. Nowhere else to go."},
+  {"rx": "식당동", "t": "식당동 메뉴판 앞에서 오늘도 한참 고민했어요.", "en": "I stood in front of the cafeteria menu for ages again today."}
+ ]
+}
