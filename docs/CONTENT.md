@@ -13,3 +13,4 @@
 | 마스코트 유니콘, 학교 색, 슬로건 First in Change | 학교 아이덴티티 https://unist.ac.kr/about-unist/unist-identity |
 | 마스코트 이름 윤이, 2021년 아기 윤이 11종 | UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=53615 |
 | 캠퍼스를 둘러싼 개발제한구역, 전원 기숙사 | UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=27079 |
+| 플립 러닝 수업, 2019년 5월 10주년 열린음악회 약 7천 명 | 영어 위키백과 「Ulsan National Institute of Science and Technology」 https://en.wikipedia.org/wiki/Ulsan_National_Institute_of_Science_and_Technology |
