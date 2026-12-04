@@ -1,0 +1,378 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "otter",
+   "icon": "🦦",
+   "n": "가막못 수달을 찾아서",
+   "xp": 80,
+   "intro": "캠퍼스를 지을 때 원래 있던 물길과 언덕을 메우지 않고 살렸다. 그 덕분인지 가막못에 천연기념물 수달이 찾아와 산다. 수달이 다니는 물가를 따라 걸어 보자.",
+   "steps": [
+    {
+     "at": {
+      "spot": "gate",
+      "area": "^정문 분수대$"
+     },
+     "n": "정문 분수대",
+     "t": "정문을 지나 처음 만나는 분수. 캠퍼스 둘레는 개발제한구역 숲이라 학교 안에 들어서면 공기부터 달라진다.",
+     "en": {
+      "n": "Main Gate Fountain",
+      "t": "The first fountain past the main gate. Campus is ringed by greenbelt forest, so the air changes the moment you step in."
+     }
+    },
+    {
+     "at": {
+      "near": "^학술정보관$"
+     },
+     "n": "학술정보관",
+     "t": "1층을 누구나 들어올 수 있게 열어 책 읽고 쉬는 공간으로 바꿨다. 책을 고르고 나가면 바로 가막못 둘레길로 이어진다.",
+     "en": {
+      "n": "UNIST Library",
+      "t": "The ground floor was opened to everyone as a place to read and rest. Pick a book, walk out, and you are on the Gamak Pond trail."
+     }
+    },
+    {
+     "at": {
+      "spot": "pond",
+      "area": "^가막못$"
+     },
+     "n": "가막못",
+     "t": "2017년 봄, 이 연못에서 봄볕을 쬐고 먹이를 잡는 수달이 카메라에 잡혔다. 멸종위기종이자 천연기념물 제330호다. 둘레길에서는 목소리를 조금 낮추자.",
+     "en": {
+      "n": "Gamak Pond",
+      "t": "In spring 2017 a camera caught an otter here sunbathing and hunting. Otters are endangered and a designated natural monument, No. 330. Keep your voice down on the trail."
+     }
+    },
+    {
+     "at": {
+      "spot": "biotope",
+      "area": "^수생비오톱 연못$|^수생비오톱$"
+     },
+     "n": "수생비오톱",
+     "t": "물풀과 작은 생물이 사는 습지. 가막천과 반연천 같은 실개천이 캠퍼스를 흐르는 학교라서 이런 자리가 가능했다.",
+     "en": {
+      "n": "Aquatic Biotope",
+      "t": "A wetland for water plants and tiny creatures. Little streams like Gamakcheon and Banyeoncheon run through campus, which is what made a spot like this possible."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "가막못에 터를 잡은 천연기념물 동물은?",
+    "o": [
+     "수달",
+     "두루미",
+     "반달가슴곰"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which natural monument animal made its home at Gamak Pond?",
+     "o": [
+      "An otter",
+      "A crane",
+      "An Asiatic black bear"
+     ]
+    }
+   },
+   "en": {
+    "n": "Looking for the Gamak Pond Otter",
+    "intro": "When the campus was built, the existing streams and hills were kept instead of filled in. Perhaps that is why an otter, a natural monument, moved into Gamak Pond. Follow the water where it roams."
+   }
+  },
+  {
+   "id": "firstchange",
+   "icon": "🦄",
+   "n": "First in Change",
+   "xp": 80,
+   "intro": "2009년 첫 신입생을 받은 젊은 학교. 처음엔 우리나라 첫 법인화 국립대학이었고 2015년에 과학기술원이 되었다. 짧지만 바쁘게 바뀐 이야기를 따라가 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "2006년 학교 자리가 정해지고 2007년 설립 법이 시행됐다. 2009년 3월 울산과학기술대학교라는 이름으로 첫 신입생이 들어왔다.",
+     "en": {
+      "n": "University Headquarters",
+      "t": "The site was chosen in 2006 and the founding law took effect in 2007. In March 2009 the first freshmen arrived at what was then Ulsan National University of Science and Technology."
+     }
+    },
+    {
+     "at": {
+      "near": "^자연과학관$"
+     },
+     "n": "자연과학관",
+     "t": "신입생은 새내기학부로 들어와 1학년을 마칠 때 전공을 고른다. 2011년에는 기초과학연구원 캠퍼스로 뽑혀 IBS 연구단들이 학교 안에 자리 잡았다.",
+     "en": {
+      "n": "Natural Science Building",
+      "t": "Freshmen enter an undeclared school and choose a major at the end of first year. In 2011 UNIST was picked as an IBS campus, and Institute for Basic Science centers moved onto campus."
+     }
+    },
+    {
+     "at": {
+      "near": "^이차전지산학연연구센터$"
+     },
+     "n": "이차전지 산학연 연구센터",
+     "t": "배터리는 이 학교의 대표 연구 분야 가운데 하나다. 손에 든 휴대폰 배터리가 오늘따라 조금 더 고맙게 느껴진다.",
+     "en": {
+      "n": "Secondary Battery Research Center",
+      "t": "Batteries are one of UNIST's signature research fields. The battery in your phone suddenly feels a little more precious."
+     }
+    },
+    {
+     "at": {
+      "near": "^제2공학관$"
+     },
+     "n": "제2공학관",
+     "t": "많은 수업이 플립 러닝이다. 강의는 미리 보고 교실에서는 토론하고 문제를 푼다. 예습을 안 하면 교실에서 숨을 곳이 없다.",
+     "en": {
+      "n": "Engineering Building 2",
+      "t": "Many classes are flipped: watch the lecture beforehand, then discuss and solve problems in class. Skip the prep and there is nowhere to hide."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "UNIST가 과학기술원이 되기 전 처음 출발할 때의 모습은?",
+    "o": [
+     "우리나라 첫 법인화 국립대학",
+     "사립 공과대학",
+     "국책 연구소"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was UNIST when it first started, before becoming a science institute?",
+     "o": [
+      "Korea's first incorporated national university",
+      "A private engineering college",
+      "A government research institute"
+     ]
+    }
+   },
+   "en": {
+    "n": "First in Change",
+    "intro": "A young school that took its first freshmen in 2009. It began as Korea's first incorporated national university and became a science and technology institute in 2015. Follow a short but busy history."
+   }
+  },
+  {
+   "id": "universe",
+   "icon": "🎤",
+   "n": "축제 UNIVERSE 무대 따라",
+   "xp": 70,
+   "intro": "학생 거의 모두가 기숙사에 사는 학교라 축제 날엔 캠퍼스 전체가 하나의 마을이 된다. 2025년 봄 축제 'UNIVERSE'의 무대를 순서대로 돌아보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^경영관$"
+     },
+     "n": "경영관 앞 잔디",
+     "t": "2025년 봄 축제 때 학생 부스가 줄지어 섰다. 동네 청소년센터 같은 지역 기관 부스도 처음으로 함께했다.",
+     "en": {
+      "n": "Management Building Lawn",
+      "t": "At the 2025 spring festival this lawn filled with student booths. For the first time, local groups like the Ulsan youth center set up booths too."
+     }
+    },
+    {
+     "at": {
+      "near": "^제1공학관$"
+     },
+     "n": "공학관 앞 잔디",
+     "t": "해 질 무렵 이 잔디에서 노래, 춤, 밴드 경연 ME:LODY가 열렸다. 낮에 실험하던 사람이 저녁엔 마이크를 잡는다.",
+     "en": {
+      "n": "Engineering Lawn",
+      "t": "At sunset this lawn hosted ME:LODY, a contest for singing, dance and bands. People who ran experiments by day grabbed the mic by evening."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "2015년 봄 축제 'Wind and Wish' 때는 이 건물에서 음악의 밤이 열렸다. 축제 이름은 해마다 바뀌어도 노래는 늘 빠지지 않는다.",
+     "en": {
+      "n": "Student Union",
+      "t": "During the 2015 spring festival, Wind and Wish, this building hosted a music night. The festival name changes every year, but the singing never skips a year."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "본부 앞 광장",
+     "t": "축제 마지막 밤 메인 무대가 이 앞에 섰다. 경연 우승팀이 막을 열고 동아리 공연과 초청 공연이 이어졌다.",
+     "en": {
+      "n": "Headquarters Plaza",
+      "t": "On the festival's last night the main stage stood here. Contest winners opened the show, followed by club performances and invited artists."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2025년 UNIST 봄 축제의 이름은?",
+    "o": [
+     "UNIVERSE",
+     "Wind and Wish",
+     "ME:LODY"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What was the 2025 UNIST spring festival called?",
+     "o": [
+      "UNIVERSE",
+      "Wind and Wish",
+      "ME:LODY"
+     ]
+    }
+   },
+   "en": {
+    "n": "Following the UNIVERSE Festival",
+    "intro": "Nearly every student lives in the dorms, so on festival days the whole campus turns into one village. Visit the stages of the 2025 spring festival, UNIVERSE, in order."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "horn",
+   "icon": "🦄",
+   "n": "윤이 뿔",
+   "d": "마스코트 유니콘 윤이의 동글동글한 뿔. 광장 분수대 물보라에 반짝인다.",
+   "at": {
+    "spot": "plaza",
+    "area": "^광장 분수대$"
+   },
+   "en": {
+    "n": "Yooni's horn",
+    "d": "The round little horn of Yooni, the unicorn mascot, glinting in the plaza fountain spray."
+   }
+  },
+  {
+   "id": "babyyooni",
+   "icon": "🎨",
+   "n": "아기 윤이 스티커",
+   "d": "2021년 학생이 그린 아기 윤이가 학부마다 하나씩 11종으로 나왔다. 프로필 사진으로 한참 유행했다.",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Baby Yooni sticker",
+    "d": "In 2021 a student drew baby Yooni in 11 versions, one per school. They were everyone's profile picture for a while."
+   }
+  },
+  {
+   "id": "otterpaw",
+   "icon": "🐾",
+   "n": "수달 발자국",
+   "d": "가막못 둘레길 진흙에 찍힌 발자국. 사진은 찍되 따라가진 말자.",
+   "at": {
+    "spot": "pond",
+    "area": "^가막못$"
+   },
+   "en": {
+    "n": "Otter pawprint",
+    "d": "A print in the mud by Gamak Pond. Take a photo, but don't follow it."
+   }
+  },
+  {
+   "id": "cell",
+   "icon": "🔋",
+   "n": "배터리 셀",
+   "d": "연구센터 앞에서 주운 작은 배터리 셀. 다 쓴 건지 새것인지는 모른다.",
+   "at": {
+    "near": "^이차전지산학연연구센터$"
+   },
+   "en": {
+    "n": "Battery cell",
+    "d": "A small cell picked up outside the battery research center. Fully charged or empty, nobody knows."
+   }
+  },
+  {
+   "id": "flipnote",
+   "icon": "📝",
+   "n": "예습 노트",
+   "d": "플립 러닝 수업 전날 밤 빼곡하게 채운 노트.",
+   "at": {
+    "near": "^제2공학관$"
+   },
+   "en": {
+    "n": "Prep notes",
+    "d": "Notes crammed full the night before a flipped class."
+   }
+  },
+  {
+   "id": "bookmark",
+   "icon": "🔖",
+   "n": "학술정보관 책갈피",
+   "d": "1층 열린 공간에서 빌린 책에 꽂혀 있던 책갈피.",
+   "at": {
+    "near": "^학술정보관$"
+   },
+   "en": {
+    "n": "Library bookmark",
+    "d": "A bookmark tucked into a book borrowed from the open ground floor."
+   }
+  },
+  {
+   "id": "ribbon",
+   "icon": "🎀",
+   "n": "네이비 에메랄드 리본",
+   "d": "학교 색 UNIST 네이비와 연두빛 UNIST 에메랄드로 짠 리본.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Navy and emerald ribbon",
+    "d": "A ribbon woven in the school colors, UNIST Navy and the light green UNIST Emerald."
+   }
+  },
+  {
+   "id": "melodymic",
+   "icon": "🎤",
+   "n": "ME:LODY 마이크",
+   "d": "해 질 녘 잔디 경연에서 쓰던 마이크. 아직 따뜻하다.",
+   "at": {
+    "near": "^제1공학관$"
+   },
+   "en": {
+    "n": "ME:LODY mic",
+    "d": "The mic from the sunset contest on the lawn. Still warm."
+   }
+  },
+  {
+   "id": "majormap",
+   "icon": "🗺️",
+   "n": "전공 고르기 지도",
+   "d": "새내기학부 1년 동안 들고 다니는, 갈림길이 많은 지도.",
+   "at": {
+    "near": "^자연과학관$"
+   },
+   "en": {
+    "n": "Major picking map",
+    "d": "A map full of forks, carried through the first year before choosing a major."
+   }
+  },
+  {
+   "id": "dormkey",
+   "icon": "🗝️",
+   "n": "생활관 열쇠",
+   "d": "거의 모든 학생이 기숙사에 사니 이 열쇠는 곧 집 열쇠다.",
+   "at": {
+    "near": "^생활관 30[0-9]동$"
+   },
+   "en": {
+    "n": "Dorm key",
+    "d": "Nearly every student lives on campus, so this is basically a house key."
+   }
+  },
+  {
+   "id": "greenleaf",
+   "icon": "🍃",
+   "n": "개발제한구역 숲 잎사귀",
+   "d": "캠퍼스를 둘러싼 숲에서 날아든 잎. 정문 잔디에 내려앉았다.",
+   "at": {
+    "spot": "gate",
+    "area": "^정문 분수대$"
+   },
+   "en": {
+    "n": "Greenbelt leaf",
+    "d": "A leaf blown in from the forest around campus, landing by the main gate."
+   }
+  }
+ ]
+}

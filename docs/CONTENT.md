@@ -14,3 +14,10 @@
 | 마스코트 이름 윤이, 2021년 아기 윤이 11종 | UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=53615 |
 | 캠퍼스를 둘러싼 개발제한구역, 전원 기숙사 | UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=27079 |
 | 플립 러닝 수업, 2019년 5월 10주년 열린음악회 약 7천 명 | 영어 위키백과 「Ulsan National Institute of Science and Technology」 https://en.wikipedia.org/wiki/Ulsan_National_Institute_of_Science_and_Technology |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(2006년 부지, 2007년 법, 2009년 첫 신입생, 첫 법인화 국립대, 2015년 과기원, 2011년 IBS, 새내기학부, 플립 러닝, 윤이와 아기 윤이 11종, 학교 색, 개발제한구역 숲, 전원 기숙사)를 다시 엮었다. 문장은 새로 썼다.
+- 가막못 수달(천연기념물 제330호), 물길과 언덕을 살린 캠퍼스, 가막천과 반연천: UNIST 뉴스센터 https://news.unist.ac.kr/kor/20170308-02
+- 학술정보관 1층 열린 공간과 가막못 둘레길: UNIST 뉴스센터 https://news.unist.ac.kr/kor/20220905-2/
+- 2025년 봄 축제 UNIVERSE(경영관 앞 부스, 공학관 앞 ME:LODY, 본부 앞 광장 메인 무대, 지역 기관 부스 처음 참여): UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=74481
+- 2015년 봄 축제 Wind and Wish(학생회관 음악의 밤): UNIST 뉴스센터 https://news.unist.ac.kr/tag/moon-night
