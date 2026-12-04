@@ -374,5 +374,138 @@
     "d": "A leaf blown in from the forest around campus, landing by the main gate."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "otterwatcher",
+   "icon": "🦦",
+   "n": "가막못 수달 지킴이",
+   "role": "둘레길을 걸으며 수달 소식을 전하는 동네 주민",
+   "at": {
+    "area": "^가막못$"
+   },
+   "trail": "otter",
+   "find": "otterpaw",
+   "lines": [
+    "쉿, 조금만 작게 말해요. 이 연못에 수달이 살거든요.",
+    "2017년 봄에 여기서 볕 쬐고 먹이 잡는 수달이 카메라에 잡혔어요. 천연기념물 제330호예요.",
+    "학교를 지을 때 물길이랑 언덕을 메우지 않고 살렸대요. 그 덕분이 아닐까 싶어요.",
+    "진흙에 발자국이 찍혀 있으면 사진만 찍고 따라가진 말아요."
+   ],
+   "en": {
+    "n": "Gamakmot otter watcher",
+    "role": "A local who walks the pond path sharing otter news",
+    "lines": [
+     "Shh, a little quieter. Otters live in this pond.",
+     "In spring 2017 a camera caught an otter sunbathing and hunting here. It's Natural Monument No. 330.",
+     "When they built the campus, they kept the streams and hills instead of filling them in. Maybe that's why.",
+     "If you see prints in the mud, take a photo but don't follow them."
+    ]
+   }
+  },
+  {
+   "id": "yooni",
+   "icon": "🦄",
+   "n": "윤이",
+   "role": "광장 분수대 앞에서 인사하는 유니콘 마스코트",
+   "at": {
+    "area": "^광장 분수대$"
+   },
+   "find": "horn",
+   "lines": [
+    "반가워! 나는 유니콘 윤이야. 뿔이 동글동글해서 안 아파.",
+    "2021년엔 학생이 그린 아기 윤이가 학부마다 하나씩 열한 가지로 나왔어. 다들 프로필 사진으로 썼지.",
+    "분수 물보라에 내 뿔 하나가 반짝이고 있을 거야. 찾으면 가져가도 돼."
+   ],
+   "en": {
+    "n": "Yooni",
+    "role": "The unicorn mascot waving by the plaza fountain",
+    "lines": [
+     "Nice to meet you! I'm Yooni the unicorn. My horn is round, so it doesn't poke.",
+     "In 2021 a student drew baby Yooni in eleven versions, one per school. Everyone used them as profile pictures.",
+     "One of my horns should be sparkling in the fountain spray. Take it if you find it."
+    ]
+   }
+  },
+  {
+   "id": "flipper",
+   "icon": "📓",
+   "n": "예습 노트 든 2학년",
+   "role": "플립 러닝 수업 전에 노트를 다시 보는 2학년",
+   "at": {
+    "near": "^제2공학관$"
+   },
+   "trail": "firstchange",
+   "find": "flipnote",
+   "lines": [
+    "잠깐만요, 이것만 마저 보고요. 오늘 수업 예습을 덜 했거든요.",
+    "여긴 수업이 플립 러닝이 많아요. 강의는 미리 보고 교실에선 토론하고 문제를 풀어요.",
+    "예습 안 하면 교실에서 숨을 곳이 없어요. 경험담입니다.",
+    "1학년 땐 새내기학부로 들어와서 1년 마치고 전공을 골라요. 저도 그 지도 들고 한참 헤맸죠."
+   ],
+   "en": {
+    "n": "Sophomore with prep notes",
+    "role": "A sophomore reviewing notes before a flipped class",
+    "lines": [
+     "One sec, let me finish this. I didn't quite finish prepping for today's class.",
+     "Lots of classes here are flipped. You watch the lecture beforehand and discuss and solve problems in class.",
+     "Skip the prep and there's nowhere to hide in class. Speaking from experience.",
+     "You enter as an undeclared freshman and pick a major after the first year. I wandered with that map for a while too."
+    ]
+   }
+  },
+  {
+   "id": "melody",
+   "icon": "🎤",
+   "n": "ME:LODY 출전 밴드 보컬",
+   "role": "낮엔 실험하고 저녁엔 마이크를 잡는 대학원생",
+   "at": {
+    "near": "^제1공학관$"
+   },
+   "trail": "universe",
+   "find": "melodymic",
+   "lines": [
+    "해 질 무렵 이 앞 잔디에서 ME:LODY 경연이 열려. 노래, 춤, 밴드 다 나와.",
+    "낮엔 실험복 입고 저녁엔 마이크 잡는 거지. 둘 다 떨리긴 마찬가지야.",
+    "우승하면 마지막 밤 본부 앞 메인 무대를 우리가 열어. 올해는 꼭.",
+    "아까 쓰던 마이크 하나를 두고 왔나 봐. 아직 따뜻하면 그거야."
+   ],
+   "en": {
+    "n": "ME:LODY band vocalist",
+    "role": "A grad student who runs experiments by day and sings by night",
+    "lines": [
+     "At sunset the ME:LODY contest happens on this lawn. Singing, dance, bands, all of it.",
+     "Lab coat by day, mic by night. Both make me nervous.",
+     "The winner opens the main stage in front of the admin building on the last night. This year, for sure.",
+     "I think I left a mic around here. If it's still warm, that's the one."
+    ]
+   }
+  },
+  {
+   "id": "dormneighbor",
+   "icon": "🔑",
+   "n": "생활관 층장",
+   "role": "같은 층 새내기들을 챙기는 3학년",
+   "at": {
+    "near": "^생활관 30[0-9]동$"
+   },
+   "find": "dormkey",
+   "lines": [
+    "어서 와. 여긴 학생 거의 모두가 기숙사에 살아. 그러니까 이 열쇠가 곧 집 열쇠야.",
+    "다들 한 동네 사니까 축제 날이면 캠퍼스 전체가 마을 잔치 같아.",
+    "주말엔 캠퍼스 둘레 숲길을 걸어 봐. 개발제한구역이라 공기부터 달라.",
+    "누가 열쇠를 흘렸던데, 주우면 나한테 말고 주인한테 돌려줘. 아, 그게 너일 수도 있겠다."
+   ],
+   "en": {
+    "n": "Dorm floor leader",
+    "role": "A junior who looks after the freshmen on the floor",
+    "lines": [
+     "Welcome. Almost every student lives in the dorms here, so this key is your house key.",
+     "Since we all live in one neighborhood, festival day feels like a village party.",
+     "On weekends walk the forest path around campus. It's a greenbelt, so even the air is different.",
+     "Someone dropped a key. Return it to its owner, not me. Oh, that might be you."
+    ]
+   }
+  }
  ]
 }
