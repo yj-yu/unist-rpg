@@ -510,9 +510,9 @@
  ],
  "clubs": [
   {"n": "오케스트라 동아리 UNISTRA", "d": "한 학기 내내 파트 연습을 쌓아 해마다 정기연주회 무대에 함께 선다.", "en": {"n": "Orchestra Club UNISTRA", "d": "Builds up section rehearsals all term and takes the stage together at the annual concert."}},
-  null,
-  null,
-  null,
+  {"n": "농구 동아리 아낙수나문", "d": "스포츠 동아리 농구팀. 해 질 녘 코트에서 슛 연습 소리가 이어진다.", "en": {"n": "Anaksunamun basketball club", "d": "A basketball club in the sports division. Shots keep falling on the court until sunset."}},
+  {"n": "인물 사진 동아리 스튜디오 인감", "d": "2013년에 생긴 인물 사진 모임. 수요일 저녁마다 증명사진을 찍어 준다.", "en": {"n": "Studio Inkam portrait photography club", "d": "A portrait photography group started in 2013. Every Wednesday evening they take ID photos for other students."}},
+  {"n": "보드게임 동아리 수담", "d": "2012년에 시작한 보드게임 동아리. 금요일 밤 동아리방에서 서너 판을 이어 둔다.", "en": {"n": "Sudam board game club", "d": "A board game club started in 2012. On Friday nights they play three or four games in a row in the club room."}},
   {"n": "천체관측 동아리 UNISTAR", "d": "하루를 마치고 캠퍼스에 망원경을 세우면 별 헤는 밤이 시작된다.", "en": {"n": "Astronomy Club UNISTAR", "d": "When the day is done they set up telescopes on campus and start counting stars."}},
   null
  ]

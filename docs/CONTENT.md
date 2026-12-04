@@ -21,3 +21,4 @@
 - 학술정보관 1층 열린 공간과 가막못 둘레길: UNIST 뉴스센터 https://news.unist.ac.kr/kor/20220905-2/
 - 2025년 봄 축제 UNIVERSE(경영관 앞 부스, 공학관 앞 ME:LODY, 본부 앞 광장 메인 무대, 지역 기관 부스 처음 참여): UNIST 뉴스센터 https://news.unist.ac.kr/kor/?p=74481
 - 2015년 봄 축제 Wind and Wish(학생회관 음악의 밤): UNIST 뉴스센터 https://news.unist.ac.kr/tag/moon-night
+- 동아리: UNIST 동아리 목록 https://www.unist.ac.kr/unist/life/circles.do , 보드게임 동아리 수담 https://news.unist.ac.kr/kor/?p=40704 , 인물 사진 동아리 스튜디오 인감 https://news.unist.ac.kr/kor/?p=36535 (요리 칸은 목록에 없어 기본 천막)
