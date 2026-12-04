@@ -188,7 +188,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [426, 134], "name": ["UNIST 정문", "UNIST Main Gate"], "plate": ["울산과학기술원", "UNIST"], "about": ["UNIST 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "UNIST Main Gate. Plenty of people pass under the school sign every day."], "snap": 40},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [426, 134], "name": ["UNIST 정문", "UNIST Main Gate"], "plate": ["울산과학기술원", "UNIST"], "about": ["울주캠퍼스 입구는 따로 문을 세우지 않고 은행나무 길로 바로 이어져요.", "The Ulju campus entrance has no gate frame and leads straight into a ginkgo-lined road."], "snap": 40, "w": 8, "parts": [{"t": "box", "s": [5, 1.3, 1], "p": [-10, 0.65, 1], "c": "#d4d0c6", "r": [0, 0, 0]}, {"t": "plate", "s": [4.0, 0.546], "p": [-10, 0.7150000000000001, 1.52], "bg": "#d4d0c6", "fg": "#1b3f73", "ry": 0}, {"t": "cyl", "s": [0.18, 0.25, 2.25, 7], "p": [-15, 1.1, -2], "c": "#6b4a33"}, {"t": "ball", "s": [1.1, 1], "p": [-15, 3.0, -2], "c": "#2f5a39", "k": [1.3, 0.8, 1.3]}, {"t": "cyl", "s": [0.18, 0.25, 2.25, 7], "p": [13, 1.1, -3], "c": "#6b4a33"}, {"t": "ball", "s": [1.1, 1], "p": [13, 3.0, -3], "c": "#2f5a39", "k": [1.3, 0.8, 1.3]}]},
  {"id": "fountain1", "kind": "fountain", "at": [145.6, 39], "name": ["정문 분수대", "Main Gate Fountain"], "about": ["정문으로 들어오면 처음 만나는 분수대.", "The first fountain you meet past the main gate."], "r": 6},
  {"id": "fountain2", "kind": "fountain", "at": [-117.2, -103.3], "name": ["광장 분수대", "Plaza Fountain"], "about": ["학생들이 모이는 광장의 분수대.", "The fountain in the plaza where students gather."], "r": 5},
  {"id": "mascot", "kind": "animal", "at": [80, 0]}
