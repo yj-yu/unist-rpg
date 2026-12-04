@@ -206,3 +206,5 @@ window.SCHOOL.shuttle = { name: ["교내 순환 셔틀", "Campus loop shuttle"],
   ] };
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["언양식 불고기", "Eonyang-style bulgogi", "🍖", 1.15, 150], ["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: UNIST 뉴스센터 기사에 캠퍼스가 회백색 벽과 통유리 건물 일색이고 이차전지 연구센터만 검은 건물이라고 나옴
+window.SCHOOL.facades = { mix: { stone: .55, glass: .35, ribbon: .1 }, names: [["학술정보관|이차전지산학연", "glass"], ["대학본부|경영관|공학관|자연과학관", "stone"], ["교수 아파트", "apt"], ["생활관|숙소", "dorm"]], tint: { stone: "#efeeea" } };
