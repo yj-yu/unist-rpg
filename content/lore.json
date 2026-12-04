@@ -36,5 +36,22 @@
   {"id": "fall", "months": [9], "icon": "🍃", "t": "2학기 개강", "en": "Fall semester starts", "hint": "자연과학관 강의실 찾아가기", "hintEn": "Find your classroom in the Natural Science Building", "rx": "자연과학관", "xp": 40, "say": "가막못 둘레 바람이 선선해졌어요. 개강이 실감 나네요.", "sayEn": "The breeze around Gamakmot has cooled. The new term feels real now."},
   {"id": "autumn", "months": [11], "icon": "🍂", "t": "숲이 물드는 달", "en": "When the woods change color", "hint": "생활관 창밖 숲 내다보기", "hintEn": "Look out at the woods from a dorm window", "rx": "생활관", "xp": 40, "say": "1학년들은 이맘때 전공 고르느라 얼굴에 고민이 가득해요.", "sayEn": "First years have worry written all over their faces this time of year, choosing their majors."},
   {"id": "winter", "months": [1, 2], "icon": "🎓", "t": "겨울방학과 졸업", "en": "Winter break and graduation", "hint": "대학본부 앞에서 졸업 사진 구경하기", "hintEn": "Watch graduation photos outside the Administration Building", "rx": "대학본부", "xp": 50, "say": "졸업식 날 윤이 인형을 안고 사진 찍는 사람이 꼭 있어요.", "sayEn": "On graduation day there's always someone posing with a Yoon-i plush."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "가막못 둘레를 걷다가 수달 그림자를 본다.", "en": "Walking around Gamakmot, you glimpse an otter's shadow."},
+   {"t": "예습 영상을 다 보고 교실에 간다. 토론에서 할 말이 많다.", "en": "You finish the prep video before class. Plenty to say in discussion."},
+   {"t": "언양 가는 버스가 기다리지 않고 온다.", "en": "The bus to Eonyang comes without a wait."},
+   {"t": "영어 문제에서 모르는 단어가 하나도 없다.", "en": "Not a single unknown word on the English exam."},
+   {"t": "윤이 굿즈 신상이 아직 남아 있다.", "en": "The new Yoon-i merch is still in stock."},
+   {"t": "숲에서 들려오는 새소리가 알람보다 먼저 깨워 준다.", "en": "Birdsong from the woods wakes you before your alarm."}
+  ],
+  "items": [
+   {"i": "🦄", "n": "윤이 키링", "en": {"n": "Yoon-i keyring"}},
+   {"i": "🥩", "n": "언양 불고기 쿠폰", "en": {"n": "Eonyang bulgogi coupon"}},
+   {"i": "📓", "n": "예습용 영어 단어장", "en": {"n": "Pre-class English vocab book"}},
+   {"i": "🦦", "n": "수달 스티커", "en": {"n": "Otter sticker"}},
+   {"i": "💚", "n": "에메랄드 펜", "en": {"n": "Emerald pen"}}
+  ]
+ }
 }

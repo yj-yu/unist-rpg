@@ -233,13 +233,15 @@
    "icon": "🦄",
    "n": "윤이 뿔",
    "d": "마스코트 유니콘 윤이의 동글동글한 뿔. 광장 분수대 물보라에 반짝인다.",
+   "h": "물보라가 튀는 광장 한가운데",
    "at": {
     "spot": "plaza",
     "area": "^광장 분수대$"
    },
    "en": {
     "n": "Yooni's horn",
-    "d": "The round little horn of Yooni, the unicorn mascot, glinting in the plaza fountain spray."
+    "d": "The round little horn of Yooni, the unicorn mascot, glinting in the plaza fountain spray.",
+    "h": "In the middle of the plaza, in the spray"
    }
   },
   {
@@ -247,12 +249,14 @@
    "icon": "🎨",
    "n": "아기 윤이 스티커",
    "d": "2021년 학생이 그린 아기 윤이가 학부마다 하나씩 11종으로 나왔다. 프로필 사진으로 한참 유행했다.",
+   "h": "동아리 홍보로 붐비는 학생 건물",
    "at": {
     "near": "^학생회관$"
    },
    "en": {
     "n": "Baby Yooni sticker",
-    "d": "In 2021 a student drew baby Yooni in 11 versions, one per school. They were everyone's profile picture for a while."
+    "d": "In 2021 a student drew baby Yooni in 11 versions, one per school. They were everyone's profile picture for a while.",
+    "h": "The student building swarming with club promos"
    }
   },
   {
@@ -260,13 +264,15 @@
    "icon": "🐾",
    "n": "수달 발자국",
    "d": "가막못 둘레길 진흙에 찍힌 발자국. 사진은 찍되 따라가진 말자.",
+   "h": "캠퍼스 연못 둘레길 진흙",
    "at": {
     "spot": "pond",
     "area": "^가막못$"
    },
    "en": {
     "n": "Otter pawprint",
-    "d": "A print in the mud by Gamak Pond. Take a photo, but don't follow it."
+    "d": "A print in the mud by Gamak Pond. Take a photo, but don't follow it.",
+    "h": "In the mud on the path around the campus pond"
    }
   },
   {
@@ -274,12 +280,14 @@
    "icon": "🔋",
    "n": "배터리 셀",
    "d": "연구센터 앞에서 주운 작은 배터리 셀. 다 쓴 건지 새것인지는 모른다.",
+   "h": "배터리를 연구하는 센터 앞",
    "at": {
     "near": "^이차전지산학연연구센터$"
    },
    "en": {
     "n": "Battery cell",
-    "d": "A small cell picked up outside the battery research center. Fully charged or empty, nobody knows."
+    "d": "A small cell picked up outside the battery research center. Fully charged or empty, nobody knows.",
+    "h": "Outside the center that studies batteries"
    }
   },
   {
@@ -287,12 +295,14 @@
    "icon": "📝",
    "n": "예습 노트",
    "d": "플립 러닝 수업 전날 밤 빼곡하게 채운 노트.",
+   "h": "두 번째 공대 건물 근처",
    "at": {
     "near": "^제2공학관$"
    },
    "en": {
     "n": "Prep notes",
-    "d": "Notes crammed full the night before a flipped class."
+    "d": "Notes crammed full the night before a flipped class.",
+    "h": "Near the second engineering building"
    }
   },
   {
@@ -300,12 +310,14 @@
    "icon": "🔖",
    "n": "학술정보관 책갈피",
    "d": "1층 열린 공간에서 빌린 책에 꽂혀 있던 책갈피.",
+   "h": "1층이 활짝 열린 책의 집",
    "at": {
     "near": "^학술정보관$"
    },
    "en": {
     "n": "Library bookmark",
-    "d": "A bookmark tucked into a book borrowed from the open ground floor."
+    "d": "A bookmark tucked into a book borrowed from the open ground floor.",
+    "h": "The house of books with a wide-open ground floor"
    }
   },
   {
@@ -313,12 +325,14 @@
    "icon": "🎀",
    "n": "네이비 에메랄드 리본",
    "d": "학교 색 UNIST 네이비와 연두빛 UNIST 에메랄드로 짠 리본.",
+   "h": "학교 살림을 맡아 보는 본부",
    "at": {
     "near": "^대학본부$"
    },
    "en": {
     "n": "Navy and emerald ribbon",
-    "d": "A ribbon woven in the school colors, UNIST Navy and the light green UNIST Emerald."
+    "d": "A ribbon woven in the school colors, UNIST Navy and the light green UNIST Emerald.",
+    "h": "The headquarters that runs the school"
    }
   },
   {
@@ -326,12 +340,14 @@
    "icon": "🎤",
    "n": "ME:LODY 마이크",
    "d": "해 질 녘 잔디 경연에서 쓰던 마이크. 아직 따뜻하다.",
+   "h": "해 질 녘 경연이 열리는 첫 공대 건물",
    "at": {
     "near": "^제1공학관$"
    },
    "en": {
     "n": "ME:LODY mic",
-    "d": "The mic from the sunset contest on the lawn. Still warm."
+    "d": "The mic from the sunset contest on the lawn. Still warm.",
+    "h": "The first engineering building, home to sunset contests"
    }
   },
   {
@@ -339,12 +355,14 @@
    "icon": "🗺️",
    "n": "전공 고르기 지도",
    "d": "새내기학부 1년 동안 들고 다니는, 갈림길이 많은 지도.",
+   "h": "자연과학 강의가 모인 건물",
    "at": {
     "near": "^자연과학관$"
    },
    "en": {
     "n": "Major picking map",
-    "d": "A map full of forks, carried through the first year before choosing a major."
+    "d": "A map full of forks, carried through the first year before choosing a major.",
+    "h": "The building where natural science classes gather"
    }
   },
   {
@@ -352,12 +370,14 @@
    "icon": "🗝️",
    "n": "생활관 열쇠",
    "d": "거의 모든 학생이 기숙사에 사니 이 열쇠는 곧 집 열쇠다.",
+   "h": "300번대 번호가 붙은 생활관",
    "at": {
     "near": "^생활관 30[0-9]동$"
    },
    "en": {
     "n": "Dorm key",
-    "d": "Nearly every student lives on campus, so this is basically a house key."
+    "d": "Nearly every student lives on campus, so this is basically a house key.",
+    "h": "The dorms numbered in the 300s"
    }
   },
   {
@@ -365,13 +385,15 @@
    "icon": "🍃",
    "n": "개발제한구역 숲 잎사귀",
    "d": "캠퍼스를 둘러싼 숲에서 날아든 잎. 정문 잔디에 내려앉았다.",
+   "h": "학교 첫 문 앞 분수 옆 잔디밭",
    "at": {
     "spot": "gate",
     "area": "^정문 분수대$"
    },
    "en": {
     "n": "Greenbelt leaf",
-    "d": "A leaf blown in from the forest around campus, landing by the main gate."
+    "d": "A leaf blown in from the forest around campus, landing by the main gate.",
+    "h": "The lawn by the fountain at the front gate"
    }
   }
  ],
@@ -392,6 +414,10 @@
     "학교를 지을 때 물길이랑 언덕을 메우지 않고 살렸대요. 그 덕분이 아닐까 싶어요.",
     "진흙에 발자국이 찍혀 있으면 사진만 찍고 따라가진 말아요."
    ],
+   "after": [
+    "비오톱까지 조용히 잘 걸었어요. 수달은 그런 사람한테만 모습을 보여 준대요.",
+    "이른 아침에 다시 와 봐요. 물가가 제일 조용한 시간이에요."
+   ],
    "en": {
     "n": "Gamakmot otter watcher",
     "role": "A local who walks the pond path sharing otter news",
@@ -400,6 +426,10 @@
      "In spring 2017 a camera caught an otter sunbathing and hunting here. It's Natural Monument No. 330.",
      "When they built the campus, they kept the streams and hills instead of filling them in. Maybe that's why.",
      "If you see prints in the mud, take a photo but don't follow them."
+    ],
+    "after": [
+     "You walked to the biotope nice and quietly. They say otters only show themselves to people like that.",
+     "Come back early in the morning. That's when the water is quietest."
     ]
    }
   },
@@ -443,6 +473,10 @@
     "예습 안 하면 교실에서 숨을 곳이 없어요. 경험담입니다.",
     "1학년 땐 새내기학부로 들어와서 1년 마치고 전공을 골라요. 저도 그 지도 들고 한참 헤맸죠."
    ],
+   "after": [
+    "제2공학관까지 왔어요? 저 예습 다 끝냈어요. 이번엔 진짜예요.",
+    "다음 학기엔 전공 고르는 새내기들한테 이 길을 알려 주려고요."
+   ],
    "en": {
     "n": "Sophomore with prep notes",
     "role": "A sophomore reviewing notes before a flipped class",
@@ -451,6 +485,10 @@
      "Lots of classes here are flipped. You watch the lecture beforehand and discuss and solve problems in class.",
      "Skip the prep and there's nowhere to hide in class. Speaking from experience.",
      "You enter as an undeclared freshman and pick a major after the first year. I wandered with that map for a while too."
+    ],
+    "after": [
+     "You made it to Engineering Building 2? I finished my prep. For real this time.",
+     "Next semester I'm going to show this route to freshmen picking their majors."
     ]
    }
   },
@@ -470,6 +508,10 @@
     "우승하면 마지막 밤 본부 앞 메인 무대를 우리가 열어. 올해는 꼭.",
     "아까 쓰던 마이크 하나를 두고 왔나 봐. 아직 따뜻하면 그거야."
    ],
+   "after": [
+    "광장까지 왔구나. 축제 마지막 밤엔 거기 메인 무대에 다들 모여.",
+    "봄 축제 때 다시 와. 그땐 내가 무대 위에 있을지도 몰라."
+   ],
    "en": {
     "n": "ME:LODY band vocalist",
     "role": "A grad student who runs experiments by day and sings by night",
@@ -478,6 +520,10 @@
      "Lab coat by day, mic by night. Both make me nervous.",
      "The winner opens the main stage in front of the admin building on the last night. This year, for sure.",
      "I think I left a mic around here. If it's still warm, that's the one."
+    ],
+    "after": [
+     "You made it to the plaza. On the last night of the festival everyone gathers at the main stage there.",
+     "Come back for the spring festival. I might be up on that stage."
     ]
    }
   },
