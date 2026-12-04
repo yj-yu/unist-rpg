@@ -507,5 +507,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "오케스트라 동아리 UNISTRA", "d": "한 학기 내내 파트 연습을 쌓아 해마다 정기연주회 무대에 함께 선다.", "en": {"n": "Orchestra Club UNISTRA", "d": "Builds up section rehearsals all term and takes the stage together at the annual concert."}},
+  null,
+  null,
+  null,
+  {"n": "천체관측 동아리 UNISTAR", "d": "하루를 마치고 캠퍼스에 망원경을 세우면 별 헤는 밤이 시작된다.", "en": {"n": "Astronomy Club UNISTAR", "d": "When the day is done they set up telescopes on campus and start counting stars."}},
+  null
  ]
 }
