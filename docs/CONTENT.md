@@ -23,3 +23,12 @@
 - 2015년 봄 축제 Wind and Wish(학생회관 음악의 밤): UNIST 뉴스센터 https://news.unist.ac.kr/tag/moon-night
 - 동아리: UNIST 동아리 목록 https://www.unist.ac.kr/unist/life/circles.do , 보드게임 동아리 수담 https://news.unist.ac.kr/kor/?p=40704 , 인물 사진 동아리 스튜디오 인감 https://news.unist.ac.kr/kor/?p=36535 (요리 칸은 목록에 없어 기본 천막)
 - 응원단: 공개 자료(학교 홈페이지, 언론)에서 이름을 확인하지 못해 응원단(cheer)은 넣지 않았다(2026-12-04). 행사는 lore.json seasons에 있고 출처는 위 표.
+
+## 다듬기 출처 (2026-12-04)
+
+| 새 사실 | 출처 |
+| --- | --- |
+| 2005년 9월 울산 국립대 설립 확정, 2011년 7월 과학기술특성화대학 선정, 2013년 3월 소관 부처 미래창조과학부, 2015-09-28 울산과학기술원 전환과 10월 개원식 | 한국어 위키백과 「울산과학기술원」 https://ko.wikipedia.org/wiki/울산과학기술원 (2026-12-04 확인) |
+| 2022-09-02 학술정보관 로비 단장과 지관서가(울산 네 번째) 개관 | UNIST 뉴스센터 https://news.unist.ac.kr/unist-unveils-new-community-hub-in-the-lobby-of-its-library |
+
+lore.json에 새로 넣은 near, talk 대사는 지어낸 분위기 문장이다. 사실로 쓰지 않았다.

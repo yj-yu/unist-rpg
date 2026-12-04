@@ -14,7 +14,11 @@
   {"t": "남쪽으로 사연호가 보이는 길이 있어요. 해 질 무렵에 가 보세요.", "en": "There's a path with a view of Sayeon Lake to the south. Go around sunset."},
   {"t": "네이비랑 에메랄드 학교 색, 처음엔 어색했는데 지금은 정이 들었어요.", "en": "The navy and emerald school colors felt odd at first. Now I'm attached."},
   {"t": "울산 바다까지 생각보다 멀어서, 바다 보러 가는 날은 하루를 통째로 써요.", "en": "The Ulsan coast is farther than you'd think, so a beach trip takes the whole day."},
-  {"t": "First in Change라는 슬로건, 시험 전날 밤에 되새기면 좀 힘이 나요.", "en": "Repeating 'First in Change' the night before an exam gives me a little boost."}
+  {"t": "First in Change라는 슬로건, 시험 전날 밤에 되새기면 좀 힘이 나요.", "en": "Repeating 'First in Change' the night before an exam gives me a little boost."},
+  {"t": "KTX 울산역이 가까워서 서울 가는 길이 생각보다 짧아요. 역까지 가는 버스만 잘 타면요.", "en": "KTX Ulsan Station is close, so Seoul is nearer than you'd think. As long as you catch the bus to the station."},
+  {"t": "가을엔 영남알프스 억새 보러 가는 사람이 많아요. 저는 언젠가 간다고만 말하는 중이에요.", "en": "In autumn lots of people go see the silver grass in the Yeongnam Alps. I keep saying I'll go someday."},
+  {"t": "반구대 암각화가 근처래요. 고래 그림이 수천 년 전에 새겨졌다니, 학교 안 고래 다리를 건널 때마다 그 생각이 나요.", "en": "The Bangudae petroglyphs are nearby. Whales carved thousands of years ago. I think of them every time I cross our Whale Bridge."},
+  {"t": "기숙사 단톡방엔 늘 같이 언양 갈 사람 구하는 글이 올라와요. 택시비는 나눌수록 가벼워요.", "en": "The dorm group chat always has someone looking for company to Eonyang. Taxi fares get lighter the more you split."}
  ],
  "near": [
   {"rx": "학술정보관", "t": "학술정보관 자리는 시험 기간에 일찍 가야 있어요. 저는 오늘 늦었어요.", "en": "You need to get to the library early during exams for a seat. I was late today."},
@@ -23,7 +27,18 @@
   {"rx": "노천극장", "t": "노천극장에서 공연 있는 날은 계단에 앉을 자리도 빨리 차요.", "en": "When there's a show at the outdoor theater, even the steps fill up fast."},
   {"rx": "이차전지", "t": "저 센터가 배터리 연구하는 곳이래요. 제 폰 배터리도 좀 봐 주면 좋겠어요.", "en": "That center does battery research. I wish they'd take a look at my phone battery."},
   {"rx": "실내체육관", "t": "실내체육관은 비 오는 날 제일 붐벼요. 다들 갈 데가 없거든요.", "en": "The indoor gym is busiest on rainy days. Nowhere else to go."},
-  {"rx": "식당동", "t": "식당동 메뉴판 앞에서 오늘도 한참 고민했어요.", "en": "I stood in front of the cafeteria menu for ages again today."}
+  {"rx": "식당동", "t": "식당동 메뉴판 앞에서 오늘도 한참 고민했어요.", "en": "I stood in front of the cafeteria menu for ages again today."},
+  {"rx": "UNIST 지관서가", "t": "지관서가 소파에 앉아 책 몇 장 넘기면 과제 생각이 잠깐 멀어져요.", "en": "Flip a few pages on a Jigwanseoga sofa and the assignment drifts away for a moment."},
+  {"rx": "수생비오톱", "t": "비오톱 연못가에 서 있으면 개구리 소리가 실험실 장비 소리를 덮어 줘요.", "en": "Stand by the biotope pond and the frogs drown out the lab equipment hum."},
+  {"rx": "고래 다리|학정 다리|본관 다리|공학관 다리", "t": "다리가 많아서 건물 사이를 비 맞지 않고 건너다닐 때가 많아요. 우산 놓고 온 날 고마워요.", "en": "With all these bridges you can often cross between buildings without getting rained on. A lifesaver when I forget my umbrella."},
+  {"rx": "^제[1-5]공학관$", "t": "공학관은 번호로 불러요. 제3공학관에서 만나자 하면 다들 바로 알아들어요.", "en": "Engineering buildings go by number. Say meet at Engineering 3 and everyone knows."},
+  {"rx": "^자연과학관$", "t": "자연과학관 복도 칠판엔 누가 풀다 만 수식이 늘 남아 있어요.", "en": "The hallway whiteboard in the natural sciences building always has someone's half-solved equation."},
+  {"rx": "^경영관$", "t": "경영관에선 발표 연습하는 목소리가 영어랑 한국어로 섞여 들려요.", "en": "In the management building you hear presentation practice in a mix of English and Korean."},
+  {"rx": "^대학본부$", "t": "대학본부 앞 잔디는 졸업식 날 사진 찍는 가족들로 꽉 차요.", "en": "On graduation day the lawn by the main office fills with families taking photos."},
+  {"rx": "줄기세포연구관|첨단소재연구관|저차원탄소혁신소재연구관", "t": "연구동은 새벽에도 불이 켜져 있어요. 세포랑 소재는 주말을 모르나 봐요.", "en": "The research buildings are lit even at dawn. Cells and materials don't know weekends."},
+  {"rx": "해수자원화기술연구센터", "t": "바닷물로 뭘 만든다는 연구라니, 울산 바다가 더 가깝게 느껴져요.", "en": "Research that turns seawater into resources. Makes the Ulsan sea feel a bit closer."},
+  {"rx": "^기숙사식당$", "t": "기숙사식당은 야식 시간에 또 다른 얼굴이 돼요. 다들 잠옷 차림이에요.", "en": "The dorm cafeteria shows another face at late-night snack time. Everyone's in pajamas."},
+  {"rx": "광장 분수대|정문 분수대", "t": "분수대 물소리 들리면 여름이 왔구나 싶어요.", "en": "When the fountain starts splashing, I know summer is here."}
  ]
 ,
  "seasons": [
