@@ -225,6 +225,69 @@
     "n": "Following the UNIVERSE Festival",
     "intro": "Nearly every student lives in the dorms, so on festival days the whole campus turns into one village. Visit the stages of the 2025 spring festival, UNIVERSE, in order."
    }
+  },
+  {
+   "id": "seawater",
+   "icon": "🌊",
+   "n": "바닷물 전지와 잠기는 고래",
+   "xp": 60,
+   "intro": "바닷물로 전기를 담는 연구실에서 출발해, 해마다 물에 잠기는 고래 그림이 있는 사연호까지 걸어 보자. 물을 쓰는 법과 물을 다스리는 법에 관한 이야기다.",
+   "steps": [
+    {
+     "at": {
+      "near": "^해수자원화기술연구센터$"
+     },
+     "n": "해수자원화기술연구센터",
+     "t": "이 학교 연구팀이 2014년 바닷물 전지를 처음 만들었다. 바닷물 속 나트륨 이온만 드나들게 해서 전기를 담는다. 비싼 리튬 대신 쓸 수 있을지 기대를 모은다.",
+     "en": {
+      "n": "Seawater Resources Technology Center",
+      "t": "A team here built the first seawater battery in 2014. It stores electricity by letting only the sodium ions in seawater pass through. People hope it can stand in for costly lithium."
+     }
+    },
+    {
+     "at": {
+      "near": "^해수자원화기술연구센터$"
+     },
+     "n": "연구센터 건물",
+     "t": "2019년 3월 첫 삽을 뜬 지하 1층, 지상 5층 건물이다. 바닷물 전지 말고도 바닷물을 마실 물로 바꾸는 연구, 바닷물에서 수소를 얻는 연구가 함께 이루어진다.",
+     "en": {
+      "n": "The Research Building",
+      "t": "Ground was broken in March 2019 for this building with five floors above ground and one below. Besides seawater batteries, people here study turning seawater into drinking water and pulling hydrogen out of it."
+     }
+    },
+    {
+     "at": {
+      "area": "^사연호$"
+     },
+     "n": "사연호",
+     "t": "1965년 사연댐이 생기며 생긴 호수로 울산의 마실 물을 모은다. 물높이가 해발 53m를 넘으면 위쪽 반구천의 고래 암각화가 잠기기 시작한다. 2014년부터 취수탑으로 물을 빼 한 해 151일이던 침수가 39일로 줄었다.",
+     "en": {
+      "n": "Lake Sayeon",
+      "t": "This lake formed when Sayeon Dam was built in 1965, and it holds drinking water for Ulsan. Once the water rises above 53 m, the whale carvings upstream on the Bangucheon begin to go under. Since 2014 an intake tower has drawn the water down, cutting flooded days from 151 a year to 39."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "바닷물 전지는 바닷물 속 어떤 이온으로 전기를 담을까?",
+    "o": [
+     "나트륨 이온",
+     "리튬 이온",
+     "철 이온"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which ions in seawater does the seawater battery use to store electricity?",
+     "o": [
+      "Sodium ions",
+      "Lithium ions",
+      "Iron ions"
+     ]
+    }
+   },
+   "en": {
+    "n": "Seawater Batteries and Sinking Whales",
+    "intro": "Start at the lab that stores electricity in seawater, then walk to Lake Sayeon, where ancient whale carvings go underwater every year. A story about using water and taming it."
+   }
   }
  ],
  "finds": [
@@ -555,11 +618,46 @@
   }
  ],
  "clubs": [
-  {"n": "오케스트라 동아리 UNISTRA", "d": "한 학기 내내 파트 연습을 쌓아 해마다 정기연주회 무대에 함께 선다.", "en": {"n": "Orchestra Club UNISTRA", "d": "Builds up section rehearsals all term and takes the stage together at the annual concert."}},
-  {"n": "농구 동아리 아낙수나문", "d": "스포츠 동아리 농구팀. 해 질 녘 코트에서 슛 연습 소리가 이어진다.", "en": {"n": "Anaksunamun basketball club", "d": "A basketball club in the sports division. Shots keep falling on the court until sunset."}},
-  {"n": "인물 사진 동아리 스튜디오 인감", "d": "2013년에 생긴 인물 사진 모임. 수요일 저녁마다 증명사진을 찍어 준다.", "en": {"n": "Studio Inkam portrait photography club", "d": "A portrait photography group started in 2013. Every Wednesday evening they take ID photos for other students."}},
-  {"n": "보드게임 동아리 수담", "d": "2012년에 시작한 보드게임 동아리. 금요일 밤 동아리방에서 서너 판을 이어 둔다.", "en": {"n": "Sudam board game club", "d": "A board game club started in 2012. On Friday nights they play three or four games in a row in the club room."}},
-  {"n": "천체관측 동아리 UNISTAR", "d": "하루를 마치고 캠퍼스에 망원경을 세우면 별 헤는 밤이 시작된다.", "en": {"n": "Astronomy Club UNISTAR", "d": "When the day is done they set up telescopes on campus and start counting stars."}},
+  {
+   "n": "오케스트라 동아리 UNISTRA",
+   "d": "한 학기 내내 파트 연습을 쌓아 해마다 정기연주회 무대에 함께 선다.",
+   "en": {
+    "n": "Orchestra Club UNISTRA",
+    "d": "Builds up section rehearsals all term and takes the stage together at the annual concert."
+   }
+  },
+  {
+   "n": "농구 동아리 아낙수나문",
+   "d": "스포츠 동아리 농구팀. 해 질 녘 코트에서 슛 연습 소리가 이어진다.",
+   "en": {
+    "n": "Anaksunamun basketball club",
+    "d": "A basketball club in the sports division. Shots keep falling on the court until sunset."
+   }
+  },
+  {
+   "n": "인물 사진 동아리 스튜디오 인감",
+   "d": "2013년에 생긴 인물 사진 모임. 수요일 저녁마다 증명사진을 찍어 준다.",
+   "en": {
+    "n": "Studio Inkam portrait photography club",
+    "d": "A portrait photography group started in 2013. Every Wednesday evening they take ID photos for other students."
+   }
+  },
+  {
+   "n": "보드게임 동아리 수담",
+   "d": "2012년에 시작한 보드게임 동아리. 금요일 밤 동아리방에서 서너 판을 이어 둔다.",
+   "en": {
+    "n": "Sudam board game club",
+    "d": "A board game club started in 2012. On Friday nights they play three or four games in a row in the club room."
+   }
+  },
+  {
+   "n": "천체관측 동아리 UNISTAR",
+   "d": "하루를 마치고 캠퍼스에 망원경을 세우면 별 헤는 밤이 시작된다.",
+   "en": {
+    "n": "Astronomy Club UNISTAR",
+    "d": "When the day is done they set up telescopes on campus and start counting stars."
+   }
+  },
   null
  ]
 }
