@@ -288,6 +288,70 @@
     "n": "Seawater Batteries and Sinking Whales",
     "intro": "Start at the lab that stores electricity in seawater, then walk to Lake Sayeon, where ancient whale carvings go underwater every year. A story about using water and taming it."
    }
+  },
+  {
+   "id": "bulgogi",
+   "icon": "🔥",
+   "n": "언양 불고기 길",
+   "xp": 60,
+   "intro": "학교가 있는 언양읍은 불고기로 이름난 동네다. 밥집에서 출발해 버스 정류장과 정문까지 걸으며 이 동네 소고기 이야기를 들어 보자.",
+   "steps": [
+    {
+     "at": {
+      "poi": "^학생식당$"
+     },
+     "n": "학생식당",
+     "t": "언양은 해발 1,000m가 넘는 가지산, 신불산에 둘러싸여 소가 먹을 풀이 넉넉했다. 그래서 예부터 소를 많이 길렀고, 일제강점기에는 도축장과 푸줏간이 늘었다.",
+     "en": {
+      "n": "Student Cafeteria",
+      "t": "Eonyang is ringed by Gajisan and Sinbulsan, both over 1,000 m high, so there was plenty of grass for cattle. People raised cows here for a long time, and slaughterhouses and butcher shops grew during the Japanese colonial era."
+     }
+    },
+    {
+     "at": {
+      "poi": "^울산과학기술원입구$"
+     },
+     "n": "학교 입구 정류장",
+     "t": "1960년대 말 경부고속도로 공사에 모인 일꾼들이 연탄 드럼통 위 석쇠에 고기를 얹고 소금만 뿌려 구워 먹었다. 고속도로가 열리자 경주, 부산에서도 손님이 찾아왔고 1988년 향토음식이 되었다.",
+     "en": {
+      "n": "Campus Entrance Bus Stop",
+      "t": "In the late 1960s, workers building the Gyeongbu Expressway grilled beef on wire grates over coal-briquette drums with nothing but salt. Once the road opened, diners came from Gyeongju and Busan, and in 1988 the dish was named a local specialty."
+     }
+    },
+    {
+     "at": {
+      "spot": "gate",
+      "area": "^정문 분수대$"
+     },
+     "n": "정문",
+     "t": "지금의 언양불고기는 얇게 썬 소고기를 간장 양념에 재워 참숯 석쇠에 굽는다. 2006년 나라의 첫 한우 불고기 특구가 되었고, 1999년부터 언양과 봉계가 번갈아 불고기 축제를 연다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "Today's Eonyang bulgogi is thinly sliced beef marinated in soy sauce and grilled on a wire grate over hardwood charcoal. In 2006 the town became the country's first Korean beef bulgogi special zone, and since 1999 Eonyang and nearby Bonggye have taken turns hosting a bulgogi festival."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "고속도로 공사 일꾼들이 처음 구워 먹은 언양 불고기는 어떤 맛이었을까?",
+    "o": [
+     "소금만 뿌린 소금구이",
+     "고추장 양념구이",
+     "간장 양념구이"
+    ],
+    "a": 0,
+    "en": {
+     "q": "How did the expressway workers first season the beef they grilled in Eonyang?",
+     "o": [
+      "Just salt",
+      "Red pepper paste",
+      "Soy sauce marinade"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Eonyang Bulgogi Walk",
+    "intro": "Eonyang, the town around campus, is famous for bulgogi. Walk from the cafeteria to the bus stop and the main gate and hear how this town's beef got its name."
+   }
   }
  ],
  "finds": [
